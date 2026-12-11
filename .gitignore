@@ -1,0 +1,13 @@
+node_modules/
+data/
+.env
+*.log
+.DS_Store
+
+# Medias et documents de l'entreprise : non publies
+public/docs/
+public/uploads/
+public/video/
+public/img/brand/
+public/img/products/
+public/img/universes/
